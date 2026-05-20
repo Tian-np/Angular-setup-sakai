@@ -2,6 +2,12 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.1.
 
+## Sakai (PrimeNG) template
+
+The UI is based on the official [**Sakai-ng**](https://github.com/primefaces/sakai-ng) admin template for PrimeNG: app shell (sidebar, topbar, footer), dashboard, UI kit demos, auth pages (`/auth/login`, etc.), landing, and documentation. Global styles live under `src/assets/` (layout SCSS, Tailwind + PrimeUI plugin). PrimeNG is configured with the Aura preset and dark mode via the `.app-dark` selector (`src/app.config.ts`).
+
+Upstream Sakai keeps `src/assets` as a **git submodule** (`sakai-assets`). This repo vendors the full `src/assets` tree so you do not need submodules for a normal clone.
+
 ## Development server
 
 To start a local development server, run:
